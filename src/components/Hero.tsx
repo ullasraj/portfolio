@@ -30,9 +30,6 @@ const Hero = () => {
             <a href="#contact" className={styles.primaryBtn}>
               Hire Me <ArrowRight size={18} />
             </a>
-            <a href="/resume.pdf" className={styles.secondaryBtn} download>
-              Resume <Download size={18} />
-            </a>
           </div>
 
           <div className={`${styles.socials} animate-fade-in`}>
